@@ -1,1 +1,1 @@
-t
+The player will play as Spider-Man and will be tasked with going around the city to take pictures of things happening to report on for the Daily Bugle. The player can walk around, but will have to rely on their web slinging to get around much faster, which is important because they will have to complete the objectives before time runs out. 
