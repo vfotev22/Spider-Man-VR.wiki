@@ -1,5 +1,5 @@
 The player will play as Spider-Man and will be tasked with going around the city to take pictures of things happening to report on for the Daily Bugle. The player can walk around, but will have to rely on their web slinging to get around much faster, which is important because they will have to complete the objectives before time runs out. The player will also be tasked with fighting criminals by using their web shooters to throw objects at them in order to defeat them.
 
-<p style="color:#ff4d4d;">
+<p style="color:#4da6ff;">
 The player will be able to interact with the world by swinging from the buildings in the city. The player will also interact with the environment by being able to take pictures of certain events happening in the city for Spider-Man's job. Another way that the player will interact with the city is by giving them the ability to climb the walls of the buildings to make the player feel like Spider-Man truly. 
 </p>
