@@ -102,3 +102,9 @@ This mechanic:
 * Environmental verticality heavily impacts route optimization
 * Momentum conservation plays a major role in traversal efficiency
 * High-speed maneuvering increases player skill ceiling
+
+## Interaction Mechanisms
+
+* Interacting with building by shooting webs at them and swinging off of the webs
+* Interacting with building by climbing on them
+* Interact with enemies by webbing them up and slamming them into a wall in the environment to incapacitate them
