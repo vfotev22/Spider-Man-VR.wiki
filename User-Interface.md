@@ -40,7 +40,7 @@ The HUD is minimal to preserve VR immersion. There are currently two elements di
 * **Timer** (top-centre) – counts up from the moment the level starts, tracking how long the player has taken. Finishing faster results in a better score.
 * **Photos taken** (top-right) – displays how many of the three required photos have been taken (e.g. Photos: 0 / 3).
 
-![In-game HUD screenshot](https://cdn.discordapp.com/attachments/1045886400941273159/1490541007052345524/image.png?ex=69d46dfc&is=69d31c7c&hm=8803e80164e86cd04874411d22a363d64227d8975b5a4d36596dfc1f89108f3c&)
+![In-game HUD screenshot](https://drive.google.com/file/d/19mxNwFfUOg8q6CQ968sLzIpo2wZoYRn1/view?usp=sharing)
 
 ---
 
