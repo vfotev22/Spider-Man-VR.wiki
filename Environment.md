@@ -16,6 +16,7 @@ The existing layout provides a foundation for the environmental design but all n
 <img width="939" height="610" alt="Screenshot 2026-02-21 at 8 29 56 PM" src="https://github.com/user-attachments/assets/3ec7c61e-3476-4ac8-a439-64ccb811e2af" />
 <img width="937" height="609" alt="Screenshot 2026-02-21 at 8 30 31 PM" src="https://github.com/user-attachments/assets/712beaab-2444-4999-adf5-0e08a82d7f87" />
 <img width="391" height="549" alt="Screenshot 2026-02-21 at 8 32 31 PM" src="https://github.com/user-attachments/assets/8e5da3a9-1231-4e9e-ac96-7f3833456a40" />
+
 ## Week 6
 
 <img width="1036" height="801" alt="Screenshot 2026-03-01 at 12 20 26 AM" src="https://github.com/user-attachments/assets/b2c7cc0c-e90a-41ee-9f6c-85950eb252db" />
