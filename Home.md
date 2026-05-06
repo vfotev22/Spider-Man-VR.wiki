@@ -20,5 +20,4 @@ In this VR game, you will take on the role of Spider-Man.
 The main gameplay loop includes: 
 - Exploring New York City
 - Swinging between buildings using web swinging
-- Traveling to crime locations to defeat enemies
 - Taking pictures for J. Jonah Jameson to earn money for rent.
