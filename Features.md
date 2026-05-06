@@ -79,21 +79,16 @@ The physics system requires accurate hand and body tracking to ensure smooth mom
 
 ---
 
-## Tasks During Travel
-
-Traversal is not purely transitional. While moving between combat objectives, the player can engage in secondary tasks:
-
-### Mid-Travel Self-Photography
+### Mid-Travel Photography
 
 Players can:
 
-* Take in-game selfies as Spider-Man at photo points
+* Take in-game pictures of the environment at photo points
 
 This mechanic:
 
 * Rewards skilled traversal
 * Encourages exploration of the city
-* Adds gameplay variety between combat encounters
 
 ---
 
@@ -107,4 +102,3 @@ This mechanic:
 
 * Interacting with building by shooting webs at them and swinging off of the webs
 * Interacting with building by climbing on them
-* Interact with enemies by webbing them up and slamming them into a wall in the environment to incapacitate them
